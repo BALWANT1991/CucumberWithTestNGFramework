@@ -1,0 +1,9 @@
+<extentreports>
+  <configuration>
+    <theme>standard</theme>
+    <encoding>utf-8</encoding>
+    <protocol>HTTPS</protocol>
+    <documentTitle>Automation Report</documentTitle>
+    <reportName>BDD Cucumber + TestNG</reportName>
+  </configuration>
+</extentreports>

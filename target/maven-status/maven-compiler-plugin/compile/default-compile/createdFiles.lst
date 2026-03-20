@@ -1,0 +1,9 @@
+pages\BasePage.class
+pages\InventoryPage.class
+config\ConfigLoader.class
+utils\WebDriverFactory.class
+pages\LoginPage.class
+utils\CSVUtil.class
+utils\ScreenshotUtil.class
+utils\ExtentManager.class
+utils\DriverManager.class
